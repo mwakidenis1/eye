@@ -366,7 +366,7 @@ For technical questions or issues:
 3. Create a new issue with detailed information
 
 ---
-**Made with ❤️ by**: mwakidenis
-**Last Updated**: January 1, 2027
-**Build Status**: ✅ Passing
+**Made with ❤️ by**: mwakidenis <br>
+**Last Updated**: January 1, 2027 <br>
+**Build Status**: ✅ Passing<br>
 **Latest Verification**: APK successfully compiled and installed on Android 14 emulator
