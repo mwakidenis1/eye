@@ -92,7 +92,7 @@
 
         android:supportsRtl="true"
 
-        android:theme="@style/Theme.WallpaperApplication"
+        android:theme="@style/Theme.Eye"
 
         android:usesCleartextTraffic="true">
 
