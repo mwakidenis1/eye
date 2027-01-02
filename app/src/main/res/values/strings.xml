@@ -1,7 +1,7 @@
 <resources>
 
     <string name="app_name">eye</string>
-
+    <string name="settings">Settings</string>
     <string name="consent_text">Please agree to the terms and conditions.</string>
 
     <string name="toggle_streaming">Enable Streaming</string>
