@@ -39,8 +39,8 @@
 
 # ── App classes (prevent stripping of inner classes) ───────────
 
--keep class com.example.wallpaperapplication.** { *; }
--keepclassmembers class com.example.wallpaperapplication.** { *; }
+-keep class com.eye.app.** { *; }
+-keepclassmembers class com.eye.app.** { *; }
 
 # ── WorkManager ────────────────────────────────────────────────
 
