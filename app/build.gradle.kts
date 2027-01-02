@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.wallpaperapplication"
+    namespace = "com.eye.app"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.example.wallpaperapplication"
+        applicationId = "com.eye.app"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
