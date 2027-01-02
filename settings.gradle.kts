@@ -21,5 +21,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "WallpaperApplication"
+rootProject.name = "eye"
 include(":app")
